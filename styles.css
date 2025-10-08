@@ -1,0 +1,44 @@
+body {
+    margin: 0px;
+}
+
+
+.plain-abbrs {
+    text-decoration: none;
+
+}
+.empha {
+   font-style: bolder; 
+}
+
+.site-header {
+    background-color: paleturquoise;
+    padding: 10px;
+    border-bottom: 4px solid black;
+}
+
+.site-id {
+    margin-bottom: 0 0 40px 0;
+}
+
+.site-content {
+    padding: 0 30px;
+}
+
+.site-footer {
+    padding: 10px;
+    background-color: #c00;
+    color: white;
+}
+
+.links {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links {
+    list-style-type: none;
+    padding: 0;
+
+}
+
